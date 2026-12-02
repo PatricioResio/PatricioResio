@@ -17,8 +17,9 @@ Construyo interfaces claras, rápidas y multilingües con React y TypeScript. Es
 ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat&logo=astro&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 
-Material UI · Vite · Sass · [Supabase y Zustand: dejá solo lo que hayas usado]
+Material UI · Vite · Sass · Zustand
 
 **Aprendiendo ahora:** backend.
 
